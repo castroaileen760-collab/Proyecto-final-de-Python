@@ -39,7 +39,7 @@ Editor de código: Visual Studio Code.
 
  6. Integrantes:
 
-Nombre: Escribe aquí tu nombre.
+Nombre: Aileen Castro, Anahis Bethancourt.
 
 7. Repositorio de GitHub
 
